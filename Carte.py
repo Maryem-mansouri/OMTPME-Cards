@@ -142,6 +142,8 @@ MAP_LABEL_CONFIG = {
 
     "Tanger-Tétouan-Al Hoceima": {
         "default_length": 0.45,
+        "legend_voffset_px": 200,      # plus petit = plus près de la carte
+        "legend_lon_offset": 0.3, 
         "provinces": {
             "Tanger-Assilah": {"length": 0.40, "side": "left"},
             "M'diq-Fnideq": {"length": 0.50, "side": "right"},
