@@ -146,7 +146,7 @@ MAP_LABEL_CONFIG = {
             "Tanger-Assilah": {"length": 0.40, "side": "left"},
             "M'diq-Fnideq": {"length": 0.50, "side": "right"},
             "Tétouan": {"length": 0.45, "side": "right","anchor_offset": {"lon": 0.07} },
-            "Fahs-Anjra": {"length": 0.4, "side": "left","anchor_offset": {"lon": 0.05,"lat": 0.05}  },
+            "Fahs-Anjra": {"length": 0.7, "side": "left","anchor_offset": {"lon": 0.05,"lat": 0.05}  },
             "Larache": {"length": 0.45, "side": "left","anchor_offset": {"lon": -0.06, "lat": 0.0}},
             "Chefchaouen": {"length": 0.45, "side": "right",
                             "anchor_offset": {"lon": -0.09, "lat": 0.15}  
